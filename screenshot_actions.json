@@ -1,0 +1,29 @@
+[
+  {
+    "id": "4d0192b0",
+    "text": "submit python project before 25/01/2026.",
+    "category": "Task",
+    "priority": "High",
+    "deadline": "25 01 2026",
+    "suggested_action": "📋 Submit this by 25 01 2026",
+    "created_at": "2026-03-12 01:26:39"
+  },
+  {
+    "id": "b6e23e18",
+    "text": "REMINDER: Database Management Exam is tomorrow ",
+    "category": "Note",
+    "priority": "Low",
+    "deadline": "No deadline detected",
+    "suggested_action": "📝 Save this as a reference note for later",
+    "created_at": "2026-03-26 00:42:48"
+  },
+  {
+    "id": "c78ac3d1",
+    "text": "{REMINDER:] Databasey Managenent{exanyis{tonorcon[ath9:OO/AM]\nFist Yorect{c}roony204)\nfarinetreurtetudent}i0ycard)",
+    "category": "Note",
+    "priority": "Low",
+    "deadline": "No deadline detected",
+    "suggested_action": "📝 Save this as a reference note for later",
+    "created_at": "2026-03-26 10:22:43"
+  }
+]
